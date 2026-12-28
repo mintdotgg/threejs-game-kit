@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "threejs-game-kit",
+  "version": "1.0.0",
+  "description": "Build three.js browser games and 3D product pages with real models instead of boxes. Includes a small complete game to start from (driving, walking, cameras, touch, sound), checks that open the result in a real browser at desktop and phone size, and a search of more than 700 free CC0 models. No account or key.",
+  "author": { "name": "Mint (FKR Inc)", "url": "https://mint.gg" },
+  "homepage": "https://github.com/mintdotgg/threejs-game-kit",
+  "repository": "https://github.com/mintdotgg/threejs-game-kit",
+  "license": "MIT",
+  "keywords": ["threejs", "webgl", "game-development", "browser-games", "glb", "gltf", "3d-models", "react-three-fiber", "product-viewer", "mcp"]
+}

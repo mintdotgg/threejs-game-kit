@@ -1,0 +1,10 @@
+[
+  { "file": "tractor.glb", "slug": "front-loader-tractor", "name": "Front Loader Tractor", "madeBy": "Kenney", "license": "CC0", "page": "https://kenney.nl/assets/car-kit" },
+  { "file": "sheep.glb", "slug": "low-poly-woolly-sheep", "name": "Low-Poly Woolly Sheep", "madeBy": "Quaternius", "license": "CC0", "page": "https://quaternius.com/packs/farmanimal.html" },
+  { "file": "barn.glb", "slug": "low-poly-red-barn", "name": "Low-Poly Red Barn", "madeBy": "Quaternius", "license": "CC0", "page": "https://quaternius.com/packs/farmbuildings.html" },
+  { "file": "silo.glb", "slug": "low-poly-farm-silo", "name": "Low-Poly Farm Silo", "madeBy": "Quaternius", "license": "CC0", "page": "https://quaternius.com/packs/farmbuildings.html" },
+  { "file": "windmill.glb", "slug": "low-poly-farm-windmill", "name": "Low-Poly Farm Windmill", "madeBy": "Quaternius", "license": "CC0", "page": "https://quaternius.com/packs/farmbuildings.html" },
+  { "file": "farmer.glb", "slug": "low-poly-farmer-character", "name": "Low-Poly Farmer Character", "madeBy": "Quaternius", "license": "CC0", "page": "https://quaternius.com/packs/ultimatemodularcharacters.html" },
+  { "file": "oak.glb", "slug": "low-poly-game-oak-tree", "name": "Low-Poly Game Oak Tree", "madeBy": "Kenney", "license": "CC0", "page": "https://kenney.nl/assets/nature-kit" },
+  { "file": "pine.glb", "slug": "low-poly-round-pine-tree", "name": "Low-Poly Round Pine Tree", "madeBy": "Kenney", "license": "CC0", "page": "https://kenney.nl/assets/nature-kit" }
+]
